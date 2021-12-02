@@ -1,2 +1,0 @@
-* Home
-* [ソフトウェアのインストール](https://github.com/penguin-syan/English_slide_translation/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
