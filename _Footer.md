@@ -1,0 +1,1 @@
+This software released under the MIT License by penguin_syan.
